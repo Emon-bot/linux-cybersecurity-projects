@@ -1,0 +1,7 @@
+
+Abdullah,CS,85
+Rahim,EEE,72
+Karim,CSE,91
+Sakib,CS,65
+Nadia,CSE,88
+Hasan,EEE,78

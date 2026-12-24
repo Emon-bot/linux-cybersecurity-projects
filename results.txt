@@ -1,0 +1,54 @@
+
+Name: Emon
+Math: 67
+English: 76
+ICT: 87
+Total: 230
+Average: 76.67
+Result: PASS
+------------------------------
+
+Name: emn
+Math: 12
+English: 45
+ICT: 68
+Total: 125
+Average: 41.67
+Result: FAIL
+------------------------------
+
+Name: emn
+Math: 45
+English: 52
+ICT: 37
+Total: 134
+Average: 44.67
+Result: PASS
+------------------------------
+
+Name: Emon
+Math: 70
+English: 80
+ICT: 60
+Total: 210
+Average: 70.00
+Result: PASS
+------------------------------
+
+Name: karim
+Math: 45
+English: 33
+ICT: 32
+Total: 110
+Average: 36.67
+Result: FAIL
+------------------------------
+
+Name: rx
+Math: r
+English: 
+ICT: f
+Total: 0
+Average: 0.00
+Result: FAIL
+------------------------------
